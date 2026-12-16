@@ -30,7 +30,7 @@ export const site = {
 export type NavId = "home" | "studio" | "work" | "services" | "journal" | "contact";
 
 export const nav: { href: string; label: string; id: NavId }[] = [
-  { href: "/", label: "Index", id: "home" },
+  { href: "/", label: "Home", id: "home" },
   { href: "/studio", label: "Studio", id: "studio" },
   { href: "/work", label: "Work", id: "work" },
   { href: "/services", label: "Services", id: "services" },

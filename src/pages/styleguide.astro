@@ -86,7 +86,7 @@ const componentRows: { name: string; file: string; desc: string }[] = [
   {/* Color tokens */}
   <section class="px-5 sm:px-6 md:px-8 py-16 md:py-20">
     <div class="mx-auto" style="max-width: 1500px;">
-      <SectionTag num="01" label="Color tokens" />
+      <SectionTag label="Color tokens" />
       <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-10">
         {colorTokens.map((c) => (
           <div>
@@ -109,7 +109,7 @@ const componentRows: { name: string; file: string; desc: string }[] = [
   {/* Typography scale */}
   <section class="px-5 sm:px-6 md:px-8 py-16 md:py-20">
     <div class="mx-auto" style="max-width: 1500px;">
-      <SectionTag num="02" label="Typography scale" />
+      <SectionTag label="Typography scale" />
       <div class="mt-10">
         {typeSamples.map((t) => (
           <div class="grid items-baseline gap-3 md:gap-8 py-6 md:py-8 border-t border-hairline grid-cols-1 md:[grid-template-columns:200px_1fr_180px]">
@@ -147,7 +147,7 @@ const componentRows: { name: string; file: string; desc: string }[] = [
       value · use), only with tighter fixed widths so it fits half the page. */}
   <section class="px-5 sm:px-6 md:px-8 py-16 md:py-20">
     <div class="mx-auto" style="max-width: 1500px;">
-      <SectionTag num="03" label="Tracking scale" />
+      <SectionTag label="Tracking scale" />
       <p class="mt-6 max-w-[640px] text-text-muted leading-[1.55]">
         Every letter-spacing the template reuses is defined as a token in
         <code class="font-mono text-[13px] bg-surface px-1.5 py-0.5 rounded">@theme</code>.
@@ -183,7 +183,7 @@ const componentRows: { name: string; file: string; desc: string }[] = [
   {/* Breakpoints */}
   <section class="px-5 sm:px-6 md:px-8 py-16 md:py-20">
     <div class="mx-auto" style="max-width: 1500px;">
-      <SectionTag num="04" label="Breakpoints" />
+      <SectionTag label="Breakpoints" />
       <p class="mt-6 max-w-[640px] text-text-muted leading-[1.55]">
         Standard Tailwind breakpoints. The template avoids custom breakpoints
         — buyers will find their muscle memory honoured.
@@ -210,7 +210,7 @@ const componentRows: { name: string; file: string; desc: string }[] = [
   */}
   <section class="px-5 sm:px-6 md:px-8 py-16 md:py-20">
     <div class="mx-auto" style="max-width: 1500px;">
-      <SectionTag num="05" label="Components" />
+      <SectionTag label="Components" />
       <p class="mt-6 max-w-[640px] text-text-muted leading-[1.55]">
         The primitives every page composes from. Each lives in
         <code class="font-mono text-[13px] bg-surface px-1.5 py-0.5 rounded">src/components/</code>
@@ -270,7 +270,7 @@ const componentRows: { name: string; file: string; desc: string }[] = [
         {/* SectionTag */}
         <div class="grid items-start gap-8 md:gap-10 py-8 md:py-10 border-t border-hairline grid-cols-1 md:[grid-template-columns:1.4fr_1fr]">
           <div>
-            <SectionTag num="01" label="Example section" />
+            <SectionTag label="Example section" />
           </div>
           <div>
             <h2 class="font-serif font-normal text-[24px] m-0" style="letter-spacing: var(--tracking-snug);">

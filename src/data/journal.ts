@@ -10,7 +10,7 @@ export const meta = {
 };
 
 export const indexCopy = {
-  sectionTag: { num: "01", label: "Reading" },
+  sectionTag: { label: "Reading" },
   title: { lead: "Notes from", accent: "the studio." }, 
   body:
     "Writing and artifacts from past, current, and future projects. ",

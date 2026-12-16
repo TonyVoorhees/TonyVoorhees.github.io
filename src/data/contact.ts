@@ -11,7 +11,7 @@ export const meta = {
 };
 
 export const hero = {
-  sectionTag: { num: "01", label: "Hello" },
+  sectionTag: { label: "Hello" },
   title: { lead: "Let's", accent: "Talk" },
   body:
     "Tell me what you're working on. I'll tell you what I think it needs.",
@@ -19,7 +19,7 @@ export const hero = {
 
 export const form = {
   web3formsKey: "1221707e-761b-4cfa-8cc4-eeab6452ffbb",
-  sectionTag: { num: "02", label: "Note" },
+  sectionTag: { label: "Note" },
   projectTypes: ["Product", "Brand", "Product + Brand", "Print", "Web", "Other"] as const,
   budgets: ["$1–10k", "$10–20k", "$20–30k", "$30–40k", "$40k+"] as const,
   defaultProjectType: "",
@@ -34,7 +34,7 @@ export const form = {
 };
 
 export const studio = {
-  sectionTag: { num: "03", label: "Studio" },
+  sectionTag: { label: "Studio" },
   info: [
     { k: "Email", v: "hello@tonyvoorhees.com", link: true },
     { k: "Location", v: "The Bay Area, CA" },

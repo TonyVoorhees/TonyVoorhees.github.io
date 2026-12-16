@@ -10,7 +10,7 @@
 // ─── (Hero) ────────────────────────────────────────────────────────────────
 export const hero = {
   eyebrows: ["Product Design", "Brand Identity", "Creative Direction"],
-  sectionTag: { num: "00", label: "index" },
+  sectionTag: { label: "" },
   // Three-line title with an italicised second line.
   title: {
     line1: "Design partner",
@@ -31,26 +31,26 @@ export const hero = {
 /** Slugs of work entries shown on the home asymmetric spread, in order. */
 export const featuredWorkSlugs = ["evgo", "seek", "wmbmx", "peggythepanda"] as const;
 export const featuredWork = {
-  sectionTag: { num: "01", label: "Work" },
+  sectionTag: { label: "Work" },
   title: { lead: "Select", accent: "Projects" },
   allWorkLabel: "All work",
 };
 
 // ─── (02) Studio statement ─────────────────────────────────────────────────
 export const studioStatement = {
-  sectionTag: { num: "02", label: "Studio" },
+  sectionTag: { label: "Studio" },
   body:
   "Design partner for founders and growing teams, shaping product, brand, and marketing into one connected effort. I translate between teams so nothing gets lost between the pitch and what ships.",
   values: [
-    { n: "01", name: "Collaboration", desc: "Vendors, platforms, teams — I run point so nothing falls through the cracks." },
-    { n: "02", name: "Originality", desc: "The idea nobody else pitched is usually the right one." },
-    { n: "03", name: "Perspective", desc: "Product, brand, and marketing teams — I find the one thing they can all agree on." },
+    { n: "", name: "Collaboration", desc: "Vendors, platforms, teams — I run point so nothing falls through the cracks." },
+    { n: "", name: "Originality", desc: "The idea nobody else pitched is usually the right one." },
+    { n: "", name: "Perspective", desc: "Product, brand, and marketing teams — I find the one thing they can all agree on." },
   ],
 };
 
 // ─── (03) Services preview ─────────────────────────────────────────────────
 export const servicesPreview = {
-  sectionTag: { num: "03", label: "Capabilities" },
+  sectionTag: { label: "How I can help" },
   allServicesLabel: "All services →",
   items: [
     { n: "01", name: "Product Design", desc: "From 0 to 1, or picking up where someone else left off." },
@@ -62,7 +62,7 @@ export const servicesPreview = {
 
 // ─── (04) Clients band (marquee) ───────────────────────────────────────────
 export const clientsBand = {
-  sectionTag: { num: "04", label: "Brands" },
+  sectionTag: { label: "Worked with" },
   names: [
     "DraftKings", "Seek AI", "Cape Atlantis Shells", "EVgo", "Super Evil Megacorp", "Champion", "AOL",
      "Wes Moore BMX", "Dahlia Cake Shop", "Peggy The Panda", "Tidy Owl", "Wojo Photo",
@@ -71,7 +71,7 @@ export const clientsBand = {
 
 // ─── (05) Awards ───────────────────────────────────────────────────────────
 export const awards = {
-  sectionTag: { num: "05", label: "Recognition" },
+  sectionTag: { label: "Recognition" },
   title: { lead: "Selected", accent: "honors" },
   intro:
     "",
@@ -91,14 +91,14 @@ export const featuredJournalSlugs = [
   "capeshells-online-shop",
 ] as const;
 export const featuredJournal = {
-  sectionTag: { num: "05", label: "Journal" },
+  sectionTag: { label: "Journal" },
   title: { lead: "Notes from", accent: "the studio" },
   allEntriesLabel: "All entries",
 };
 
 // ─── (07) Testimonials ─────────────────────────────────────────────────────
 export const testimonials = {
-  sectionTag: { num: "06", label: "Testimonials" },
+  sectionTag: { label: "Client notes" },
   items: [
     {
       quote:
@@ -114,7 +114,7 @@ export const testimonials = {
     },
     {
       quote:
-        "Tony translated everything I'd been envisioning into something that finally looked like what Dahlia felt like to me.",
+        "Tony translated everything I'd been envisioning into something that finally looked like what Dahlia Cake Shop felt like to me.",
       name: "Camila Moura Hough",
       role: "Founder, Dahlia Cake Shop",
     },
@@ -123,8 +123,8 @@ export const testimonials = {
 
 // ─── (08) Contact CTA (dark block) ─────────────────────────────────────────
 export const contactCta = {
-  sectionTag: { num: "07", label: "Contact" },
-  title: { line1: "Get in", accent: "Touch!", line3: "" },
+  sectionTag: { label: "Contact" },
+  title: { line1: "No Pitch.", accent: "Just a conversation.", line3: "" },
   ctas: {
     primary: { href: "/contact", label: "Let's Talk" },
     secondary: { href: "mailto:hello@tonyvoorhees.com", label: "hello@tonyvoorhees.com" },

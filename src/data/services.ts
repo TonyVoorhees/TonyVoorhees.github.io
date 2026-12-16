@@ -10,7 +10,7 @@ export const meta = {
 
 // ─── (01) Hero ─────────────────────────────────────────────────────────────
 export const hero = {
-  sectionTag: { num: "01", label: "What I do" },
+  sectionTag: { label: "What I do" },
   title: { lead: "Design,", accent: "connected." }, 
   body:
     "I help founders and growing teams turn ideas into products and brands — and bring them into the world.",
@@ -79,7 +79,7 @@ export const blocks = [
 
 // ─── (02) Pricing tiers ────────────────────────────────────────────────────
 export const tiers = {
-  sectionTag: { num: "02", label: "Engagement" },
+  sectionTag: { label: "Engagement" },
   title: { lead: "Ways to work ", accent: "together" },
   body:
     "Not every problem needs the same kind of engagement. Choose the level of support that fits the work — or start with a conversation and we'll figure it out together.",
@@ -132,7 +132,7 @@ export const tiers = {
 
 // ─── (03) Process ──────────────────────────────────────────────────────────
 export const process = {
-  sectionTag: { num: "03", label: "Process" },
+  sectionTag: { label: "Process" },
   title: { lead: "How it", accent: "works" },
   stages: [
     { n: "I", name: "Talk", desc: "Tell me what you're building, what's changing, or where you're stuck." },
@@ -144,7 +144,7 @@ export const process = {
 
 // ─── (04) FAQ ──────────────────────────────────────────────────────────────
 export const faq = {
-  sectionTag: { num: "04", label: "Questions, answered" },
+  sectionTag: { label: "Questions, answered" },
   items: [
     {
       q: "Not sure where to start?",
