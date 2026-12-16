@@ -10,10 +10,10 @@ export const meta = {
 
 // ─── (01) Hero ─────────────────────────────────────────────────────────────
 export const hero = {
-  sectionTag: { num: "01", label: "How I do it" },
-  title: { line1: "Product and", accent: "brand design,", line3: "the overlap is the work." },
+  sectionTag: { label: "How I do it" },
+  title: { line1: "Product and", accent: "brand design.", line3: "The overlap is the work." },
   body:
-  "25+ years in, and this is still where the work I care about most happens. I've learned the best ideas don't stop at the edge of a discipline. They carry through product, brand, and every decision that follows. That's the throughline this studio is built around.",
+  "The best ideas don't stop at the edge of a discipline. They carry through product, brand, and every decision that follows. I've spent a career learning that, and this studio is built around it."
 };
 
 // ─── Studio image ──────────────────────────────────────────────────────────
@@ -24,7 +24,7 @@ export const studioImage = {
 
 // ─── (02) Philosophy ───────────────────────────────────────────────────────
 export const philosophy = {
-  sectionTag: { num: "02", label: "Philosophy" },
+  sectionTag: { label: "Philosophy" },
   intro:
     "Tony Voorhees Studio runs lean and connects deep. I lead every project personally, bringing in trusted specialists only when the work calls for it. Exactly the team your project needs.",
   studioModel:
@@ -74,7 +74,7 @@ export const founder = {
 
 // ─── (04) Team ─────────────────────────────────────────────────────────────
 export const team = {
-  sectionTag: { num: "03", label: "Team" },
+  sectionTag: { label: "Team" },
   est: "EST. 2023",
   members: [
     {
@@ -103,7 +103,7 @@ export const team = {
 
 // ─── (05) Press ────────────────────────────────────────────────────────────
 export const press = {
-  sectionTag: { num: "04", label: "Awards & Press" },
+  sectionTag: { label: "Awards & Press" },
   items: [
     { year: "", title: "", kind: "" },
     { year: "", title: "", kind: "" },

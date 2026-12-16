@@ -11,7 +11,7 @@ export const meta = {
 };
 
 export const indexCopy = {
-  sectionTag: { num: "01", label: "Archive" },
+  sectionTag: { label: "Archive" },
   title: { lead: "Selected work.", accent: "2016→2026" },
 };
 

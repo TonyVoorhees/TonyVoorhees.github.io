@@ -6,7 +6,7 @@ import SectionTag from "../../SectionTag.astro";
 import { studio } from "../../../data/contact";
 ---
 <aside>
-  <SectionTag num={studio.sectionTag.num} label={studio.sectionTag.label} />
+  <SectionTag label={studio.sectionTag.label} />
   <div class="mt-8">
     {studio.info.map((c) => (
       <div class="py-5 border-t border-hairline">
